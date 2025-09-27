@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Networking601</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <script src="assets/js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <h1>Bienvenidos al curso Networking</h1>
+      <h2>Presentando por Juan Diego Bulla, Brandon Steve Sanabria, Juan Manuel Amaya y David Santiago Martinez</h2>
+    </header>
+
+    <nav class="navigation">
+      <ul>
+        <li><a href="#about">Resumen del contenido</a></li>
+        <li><a href="#PracticaCrimpado">Practica de Crimpado</a></li>
+        <li><a href="#LANEmpresarial">Estructura LAN Empresarial</a></li>
+        <li><a href="#WLAN">Conexion WLAN</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section id="about">
+        <h3>Acerca de este recurso</h3>
+        <p>
+          El contenido de esta pagina esta enfocado en los conceptos y
+          actividades abordadas en las clases de Networking del curso 601,
+          incluyendo temas como la practica de crimpado, la estructura de una
+          LAN empresarial y la conexion WLAN.
+        </p>
+      </section>
+
+      <section id="#PracticaCrimpado">
+        <h3>Practica de Crimpado en Cable UTP</h3>
+        <p>
+          La práctica descrita en el siguiente documento consiste en un
+          laboratorio de crimpado con cables de tipo UTP siguiendo como
+          referencia sus estándares de conexión T568A y T568B. Mediante el uso
+          de herramientas para realizar las conexiones y medir su velocidad
+          dependiendo del estándar utilizado, se plantea describir el proceso
+          detallado de como establecer una red local segura empleando la técnica
+          del crimpado.
+        </p>
+
+        <h4>El concepto de Crimpado</h4>
+        <p>
+          Dentro del contexto de las telecomunicaciones y las redes, el
+          “crimpar” es una técnica en la cual se unen o empalman cables para
+          realizar una conexión en dispositivos como routers, ordenadores y
+          servidores. Esta conexión involucra el uso de conectores ubicados en
+          cada extremo del cable, que para el caso de este laboratorio se
+          incluyen los de tipo RJ45 un estándar ampliamente utilizado, que con
+          el uso de herramientas como un pelacables y una herramienta de
+          crimpado (crimpadora), permiten crear un “latigillo” el cuál es aquel
+          cable que se empleara para probar la conexión local entre dispositivos
+          en la práctica planteada.
+        </p>
+
+        <img
+          src="https://www.tdtprofesional.com/blog/wp-content/uploads/2021/02/Que-es-y-como-crimpar-un-cable-820x505.png"
+          alt="Elementos de Crimpado"
+          srcset=""
+        />
+
+        <p>
+          <em
+            >Nota. Adaptado de TDT Profesional [Imagen], 2021, TDT Blog
+            (https://www.tdtprofesional.com/blog/que-es-y-como-crimpar-un-cable)
+          </em>
+        </p>
+
+        <h4>Los Estandares de Cableado UTP</h4>
+
+        <p>
+          Existen dos estándares principales para el cableado de cables UTP
+          (Unshielded Twisted Pair) que son T568A y T568B. Ambos estándares
+          definen la disposición de los cables dentro del conector RJ45, pero
+          difieren en el orden de los colores de los cables. La elección entre
+          estos dos estándares depende de las necesidades específicas de la red
+          y las preferencias del instalador.
+        </p>
+
+        <img
+          src="https://resource.fs.com/mall/generalImg/AQsYbxSAdoen07xBYYEcQPEKnle.png"
+          alt="Estandares de Cableado UTP"
+          srcset=""
+        />
+
+        <p>
+          <em
+            >Nota. Adaptado de FS [Imagen], 2023, ¿Cuál es la diferencia entre
+            T568A y T568B?
+            (https://resource.fs.com/mall/generalImg/AQsYbxSAdoen07xBYYEcQPEKnle.png)
+          </em>
+        </p>
+
+        <p>Algunas de las aplicaciones para cada estandar de cableado son:</p>
+        <ul>
+          <li>
+            <strong>T568A:</strong> Este estándar es comúnmente utilizado en
+            instalaciones residenciales y en algunas redes empresariales. Es
+            compatible con el estándar de cableado telefónico y es preferido en
+            entornos donde se requiere compatibilidad con sistemas de telefonía.
+          </li>
+          <li>
+            <strong>T568B:</strong> Este estándar es más común en redes
+            empresariales y comerciales. Es ampliamente utilizado en
+            instalaciones de redes de área local (LAN) y es compatible con la
+            mayoría de los equipos de red modernos.
+          </li>
+        </ul>
+
+        <h4>Tipos de conexion cables UTP</h4>
+
+        <p>
+          Dependiendo del tipo de necesidades que requiera la conexión que se
+          busca establecer se pueden aplicar distintas combinaciones de los
+          estándares mencionados. Por ejemplo una conexión directa o cable de
+          red directo es aquel en donde ambos extremos del cable tienen el mismo
+          estándar de cableado (Ej T568A- T568A), y se usa principalmente para
+          conectar dispositivos de distinto tipo como un router y un pc. Por
+          otro lado, una conexión cruzada o cable de red cruzado es el tipo de
+          conexión donde los extremos del UTP son distintos (Ej T568A- T568B),
+          esto para conectar dispositivos de un mismo tipo como un switch con
+          otro switch. Para la práctica serán probadas las siguientes
+          conexiones.
+        </p>
+
+        <img
+          src="https://resource.fs.com/mall/generalImg/H6E9bqv4IoVBwHxj3i5cExuwnhd.png"
+          alt="Conexion Directa"
+        />
+        <p>
+          <em
+            >Nota. Adaptado de FS [Imagen], 2023, ¿Qué es un cable de red
+            cruzado y cómo usarlo?
+            (https://resource.fs.com/mall/generalImg/H6E9bqv4IoVBwHxj3i5cExuwnhd.png)
+          </em>
+        </p>
+
+        <img
+          src="https://resource.fs.com/mall/generalImg/Mgl7bu0aooPY3Mxhql6cg2pknJe.jpeg"
+          alt="Conexion Cruzada"
+        />
+        <p>
+          <em
+            >Nota. Adaptado de FS [Imagen], 2023, ¿Qué es un cable de red
+            cruzado y cómo usarlo?
+            (https://resource.fs.com/mall/generalImg/4gk3bXo8f1vXnYk2Zz1y7mJtYIu.png)
+          </em>
+        </p>
+
+        <h4>Categorias de UTP</h4>
+
+        <p>
+          Los cables UTP se clasifican en diferentes categorías según su
+          capacidad de transmisión de datos y su rendimiento. Algunas de las
+          categorías más comunes incluyen:
+        </p>
+        <ul>
+          <li>
+            <strong>Cat 5e (Categoría 5e):</strong> Soporta velocidades de hasta
+            1 Gbps y es adecuado para la mayoría de las aplicaciones de redes
+            domésticas y pequeñas oficinas.
+          </li>
+          <li>
+            <strong>Cat 6 (Categoría 6):</strong> Soporta velocidades de hasta
+            10 Gbps a distancias más cortas y es ideal para redes empresariales
+            y aplicaciones que requieren un mayor ancho de banda.
+          </li>
+          <li>
+            <strong>Cat 6a (Categoría 6a):</strong> Soporta velocidades de hasta
+            10 Gbps a distancias más largas y ofrece una mejor protección contra
+            la interferencia. Es adecuado para entornos de alta densidad y
+            aplicaciones de alta velocidad.
+          </li>
+          <li>
+            <strong>Cat 7 (Categoría 7):</strong> Soporta velocidades de hasta
+            10 Gbps y ofrece una mayor protección contra la interferencia
+            electromagnética. Es utilizado en aplicaciones de alta gama y
+            entornos que requieren un rendimiento superior.
+          </li>
+        </ul>
+
+        <h5>VIDEO DE LA PRACTICA</h5>
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/FoldvrWsNRc?si=xIaJWHHv4uicCYVd"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+      </section>
+
+      <section id="LANEmpresarial">
+        <h3>Estructura Lan Empresarial</h3>
+        <p>
+          En el siguiente documento se detallará la actividad de impactado para
+          la instalación básica de una red tipo LAN; por medio de una práctica
+          de laboratorio se explorarán los procedimientos necesarios para la
+          instalación y conexión correspondientes, a su vez como los elementos
+          empleados en este ejercicio de aprendizaje como lo son: cable UTP
+          categoría 5, conectores Jack RJ45, crimpadora, impactadora, tester de
+          red, conectores RJ45; siguiendo pautas que aseguren la calidad y la
+          fiabilidad del crimpado, así como un énfasis detallado en el proceso
+          de impactado que será el proceso central que pretende ilustrar esta
+          práctica.
+        </p>
+
+        <h4>Sobre la Impactadora</h4>
+
+        <p>
+          Para el cableado de ciertas redes, la herramienta también conocida
+          como ponchadora de red o crimpadora de impacto se utiliza para la
+          instalación especializada de los hilos de un cable de red (en el caso
+          de la práctica, un cable UTP) en el interior de los piles metálicos de
+          un conector, como un Jack RJ45 o un patch panel (panel de conexión).
+          Cuenta con un mecanismo de resorte interno que presiona y desplaza los
+          cables a la posición dentro del conector donde se puede establecer una
+          conexión sólida y estable.
+        </p>
+
+        <img
+          src="https://www.electronicaembajadores.com/Datos/fotos/articulos/grandes/hr/hr91/hr91004.jpg"
+          alt="Impactadora"
+        />
+
+        <p>
+          <em
+            >Nota. Adaptado de Electrónica Embajadores [Imagen], s.f.,
+            Herramienta Impactadora RJ45
+            (https://www.electronicaembajadores.com/Datos/fotos/articulos/grandes/hr/hr91/hr91004.jpg)
+          </em>
+        </p>
+
+        <h4>El conector Jack RJ45</h4>
+        <p>
+          El conector Jack RJ45 es un tipo de conector utilizado comúnmente en
+          redes de área local (LAN) para conectar dispositivos como
+          computadoras, routers y switches. Este conector tiene ocho pines que
+          permiten la transmisión de datos a través de cables de par trenzado,
+          como los cables UTP (Unshielded Twisted Pair). El Jack RJ45 es
+          ampliamente utilizado debido a su facilidad de uso, su capacidad para
+          manejar altas velocidades de transmisión de datos y su compatibilidad
+          con una amplia variedad de dispositivos de red.
+        </p>
+
+        <img
+          src="https://http2.mlstatic.com/D_NQ_NP_2X_682818-MLM40750975391_022020-F.webp"
+          alt="Jack RJ45"
+        />
+
+        <p>
+          <em
+            >Nota. Adaptado de Mercado Libre [Imagen], s.f., Conector RJ45 Macho
+            Cat5e Utp Ethernet Red Cable Lan
+            (https://http2.mlstatic.com/D_NQ_NP_2X_682818-MLM40750975391_022020-F.webp)
+          </em>
+        </p>
+      </section>
+
+      <section id="WLAN">
+        <h3>Estructura con WLAN</h3>
+        <p>
+          En el siguiente documento se detallará el proceso realizado en los
+          laboratorios de conexión WLAN en la red empresarial previamente
+          configurada y en dos equipos con conexión remota vía WiFi. El objetivo
+          de esta práctica está centrado en comprobar el funcionamiento de un
+          enrutador y su configuración para ser instalado en una red local con
+          dispositivos, y además probar el alcance y la efectividad de las
+          conexiones inalámbricas de dos equipos portátiles utilizados en
+          distintas frecuencias disponibles, como 2.4 GHz y 5 GHz
+        </p>
+
+        <h4>Sobre WLAN</h4>
+        <p>
+          Dentro del contexto de las redes, se les conoce a las “Wireless Local
+          Area Network” como un tipo de red de área local que permite conectar a
+          una amplia variedad de dispositivos mediante medios inalámbricos. Su
+          funcionamiento esta basado en el uso de ondas que transmiten la
+          información de los equipos, y dependiendo de la frecuencia configurada
+          en el Router (dispositivo principal de una WLAN) estas pueden tener un
+          amplio o limitado alcance dependiendo a su vez de la localización o
+          establecimiento en donde se encuentre instalada. Este tipo de red es
+          bastante flexible, no depende de una infraestructura física que
+          conecte a los dispositivos presentes en una red, cuenta con una
+          configuración relativamente sencilla de ajustar gracias a que no
+          depende en su totalidad de la instalación de un cableado extendido, no
+          requiere licencias ni permisos específicos para ser instalada y
+          permite una fácil gestión remota de su funcionamiento. Y en cuanto a
+          sus limitaciones, el uso de radiofrecuencias para transmitir
+          información puede representar ciertas complicaciones; Es necesario la
+          implementación de una seguridad adecuada para evitar que los datos
+          compartidos dentro de una WLAN sean interceptados por terceros, su
+          velocidad de transferencia es inferior en la mayoría de los casos en
+          comparación a una LAN (Red de Área Local) y en general esta se
+          encuentra mas expuesta a sufrir problemas de conexión relacionados con
+          la interferencia debido a la presencia de obstáculos para las ondas
+        </p>
+
+        <h4>Los enrutadores</h4>
+        <p>
+          Los enrutadores son dispositivos encargados de redirigir la
+          información compartida dentro de una red. Estos hacen uso de paquetes
+          para transmitir distintos formatos de información, como videos,
+          imágenes, documentos, mensajes, entre otros. Cada paquete cuenta con
+          secciones que identifican a los dispositivos emisores y receptores de
+          cada comunicación iniciada, en donde la más relevante es la dirección
+          IP (Protocolo de Internet), la cual identifica a cada uno de los
+          dispositivos dentro de una LAN y WLAN, por ejemplo. Un router o
+          enrutador actúa como un controlador que busca asegurar que cada
+          paquete llegue a su destino de la forma más eficiente y rápida
+          posible. Este cuenta con un registro interno de las conexiones con las
+          que tiene alcance, lo que le permite leer la información de dirección
+          de cada paquete entrante y definir cuál es la ruta óptima para
+          reenviarlo a su destino final.
+        </p>
+
+        <img
+          src="https://phoenixnap.com/glossary/wp-content/uploads/2024/07/what-is-a-router.jpg"
+          alt="enrutador"
+        />
+
+        <p>
+          <em
+            >Nota. Adaptado de phoenixNAP [Imagen], 2024, What is a Router?
+            (https://phoenixnap.com/glossary/what-is-a-router)
+          </em>
+        </p>
+
+        <h4>Frecuencia de Redes</h4>
+
+        <p>
+          Las redes inalámbricas pueden operar en diferentes bandas de
+          frecuencia, siendo las más comunes las de 2.4 GHz y 5 GHz. Cada una de
+          estas frecuencias tiene sus propias características y ventajas. La
+          banda de 2.4 GHz ofrece un mayor alcance y es más efectiva para
+          atravesar obstáculos como paredes, pero puede estar más congestionada
+          debido a la cantidad de dispositivos que la utilizan. Por otro lado,
+          la banda de 5 GHz ofrece velocidades más rápidas y menos
+          interferencias, pero tiene un alcance más limitado y es menos efectiva
+          para atravesar obstáculos. La elección entre estas dos frecuencias
+          depende de las necesidades específicas de la red y del entorno en el
+          que se va a utilizar.
+        </p>
+
+        <h5>VIDEO PRACTICA</h5>
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/zVHG2ZfJwAk?si=adcStR_OB2EHp16R"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+
+
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; Ucundinamarca.</p>
+    </footer>
+  </body>
+</html>
